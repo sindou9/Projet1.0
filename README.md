@@ -28,4 +28,4 @@ streamlit run app.py
 
 ## Données
 
-Le fichier `base_de_donnees.xlsx` est versionné dans ce dépôt public qui contient que des données fictives ou anonymisées.
+Le fichier `base_de_donnees.xlsx` est versionné dans ce dépôt public qui contient que des données fictives.
